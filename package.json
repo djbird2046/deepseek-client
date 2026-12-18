@@ -1,0 +1,12 @@
+{
+  "name": "deepseek-client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "TAURI_APP_PATH=src-vitul vitul dev --no-dev-server -- --locked",
+    "build": "TAURI_APP_PATH=src-vitul vitul build --ci -- --locked"
+  },
+  "devDependencies": {
+    "@litevar/vitul": "0.5.9"
+  }
+}

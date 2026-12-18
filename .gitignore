@@ -1,0 +1,6 @@
+.DS_Store
+/node_modules/
+/src-vitul/gen/schemas/
+/src-vitul/target/
+/src-vitul/tauri.conf.json
+/src-vitul/vitul.conf.json

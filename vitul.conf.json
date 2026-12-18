@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "productName": "DeepSeek Client",
+  "version": "0.1.0",
+  "identifier": "io.deepseekclient.desktop",
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "DeepSeek Client",
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "url": "https://chat.deepseek.com/",
+        "width": 1200,
+        "height": 820,
+        "minWidth": 480,
+        "minHeight": 420,
+        "center": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "icon": ["src-vitul/icons/icon.png", "src-vitul/icons/icon.icns"],
+    "macOS": {
+      "signingIdentity": "-",
+      "hardenedRuntime": false
+    }
+  }
+}
