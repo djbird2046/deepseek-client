@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "productName": "DeepSeek Client",
   "version": "0.1.0",
-  "identifier": "io.deepseekclient.desktop",
+  "identifier": "net.djbird.deepseekclient",
   "app": {
     "windows": [
       {
