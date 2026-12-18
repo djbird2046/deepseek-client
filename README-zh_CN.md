@@ -2,6 +2,10 @@
 
 [English](README.md)
 
+`DeepSeek` 官方一直没有出官方的桌面客户端，但由于作者个人习惯于单独桌面客户端使用，所以特意封装了一个套壳客户端，纯套壳不保存用户信息，可安全使用。
+
+特别感谢 [Vitul](https://github.com/agentos-org/vitul) 用于本次封装，简单易用，强烈推荐。
+
 DeepSeek Client 是一款非官方的 DeepSeek 桌面客户端，通过 Vitul 和系统 WebView 在原生窗口中打开网页版。使用 DeepSeek 账号登录即可。 [DeepSeek 网页版](https://chat.deepseek.com/)
 
 ![DeepSeek Client 在 macOS 上的聊天界面](docs/screenshots/deepseek.png)

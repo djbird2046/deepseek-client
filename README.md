@@ -2,6 +2,10 @@
 
 [简体中文](README-zh_CN.md)
 
+I prefer using DeepSeek Chat in a dedicated desktop window, so I built this lightweight wrapper for `chat.deepseek.com`. DeepSeek handles sign-in, and the system webview manages the session.
+
+Thanks to the Vitul team for making this app easy to build. I highly recommend their toolkit. [Vitul](https://github.com/agentos-org/vitul)
+
 DeepSeek Client is an unofficial desktop client for DeepSeek Chat. It uses Vitul and the system webview to open the chat website in a native window. Sign in with your DeepSeek account. [DeepSeek Chat](https://chat.deepseek.com/)
 
 ![DeepSeek Client chat interface on macOS](docs/screenshots/deepseek.png)
