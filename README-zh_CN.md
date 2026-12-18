@@ -4,6 +4,8 @@
 
 DeepSeek Client 是一款非官方的 DeepSeek 桌面客户端，通过 Vitul 和系统 WebView 在原生窗口中打开网页版。使用 DeepSeek 账号登录即可。 [DeepSeek 网页版](https://chat.deepseek.com/)
 
+![DeepSeek Client 在 macOS 上的聊天界面](docs/screenshots/deepseek.png)
+
 ## 在 macOS 上构建
 
 当前构建已在运行 macOS 27.2.1 的 Apple 芯片 Mac 上测试。构建需要安装 Node.js（含 npm）、Rust 和 Xcode Command Line Tools。

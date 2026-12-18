@@ -4,6 +4,8 @@
 
 DeepSeek Client is an unofficial desktop client for DeepSeek Chat. It uses Vitul and the system webview to open the chat website in a native window. Sign in with your DeepSeek account. [DeepSeek Chat](https://chat.deepseek.com/)
 
+![DeepSeek Client chat interface on macOS](docs/screenshots/deepseek.png)
+
 ## Build on macOS
 
 The current build has been tested on Apple silicon running macOS 27.2.1. To build it, install Node.js with npm, Rust, and Xcode Command Line Tools.
