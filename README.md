@@ -1,6 +1,8 @@
 # DeepSeek Client
 
-[简体中文](README-zh_CN.md)
+[简体中文](README-zh_CN.md) · [Download DeepSeek Client](https://github.com/djbird2046/deepseek-client/releases/latest)
+
+> Related project · [ChatGPT Client](https://github.com/djbird2046/chatgpt-client) · [Download ChatGPT Client](https://github.com/djbird2046/chatgpt-client/releases/latest)
 
 I prefer using DeepSeek Chat in a dedicated desktop window, so I built this lightweight wrapper for `chat.deepseek.com`. DeepSeek handles sign-in, and the system webview manages the session.
 

@@ -1,6 +1,8 @@
 # DeepSeek Client
 
-[English](README.md)
+[English](README.md) · [下载 DeepSeek Client](https://github.com/djbird2046/deepseek-client/releases/latest)
+
+> 关联项目 · [ChatGPT Client](https://github.com/djbird2046/chatgpt-client) · [下载 ChatGPT Client](https://github.com/djbird2046/chatgpt-client/releases/latest)
 
 `DeepSeek` 官方一直没有出官方的桌面客户端，但由于作者个人习惯于单独桌面客户端使用，所以特意封装了一个套壳客户端，纯套壳不保存用户信息，可安全使用。
 
